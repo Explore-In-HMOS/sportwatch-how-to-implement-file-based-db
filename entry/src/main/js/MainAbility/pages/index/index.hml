@@ -1,0 +1,25 @@
+<div class="container">
+    <div style="height: 15%; width: 100%; justify-content: center; align-items: center; background-color: blue;"
+         @click="addNew">
+        <text style="font-size: 24px; color: white;">Add +</text>
+    </div>
+    <list style="width: 70%; height: 70%;">
+        <list-item style="width: 100%; height: 30px; border-radius: 7.5px; background-color: gray; margin-top: 5px;
+                margin-bottom: 5px;" for="{{ record in records }}">
+            <text style="font-size: 24px; color: white;">{{ record.time }}</text>
+        </list-item>
+    </list>
+    <div style="height: 15%; width: 100%; justify-content: center; align-items: center;">
+        <div style="height: 100%; width: 25%; justify-content: center; align-items: center; background-color: blue;
+                border-radius: 10px;"
+             @click="goPrePage">
+            <text style="font-size: 24px; color: white;">{{ l }}</text>
+        </div>
+        <text style="font-size: 24px; color: white; margin: 8px">{{ page }}</text>
+        <div style="height: 100%; width: 25%; justify-content: center; align-items: center; background-color: blue;
+                border-radius: 10px;"
+             @click="goNextPage">
+            <text style="font-size: 24px; color: white;">{{ r }}</text>
+        </div>
+    </div>
+</div>
